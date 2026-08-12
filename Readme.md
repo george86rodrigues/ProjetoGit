@@ -1,0 +1,1 @@
+Ola esse arquivo ajuda vc a compreender o GIT
